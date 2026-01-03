@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Rudra Raj | Gen AI Portfolio</title>
+<style>
+* {margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body {background:linear-gradient(135deg,#74ebd5,#9face6);line-height:1.7;}
+header {background:#020617;color:white;padding:50px 20px;text-align:center;}
+header h1 {font-size:42px;}
+nav {background:white;position:sticky;top:0;box-shadow:0 10px 20px rgba(0,0,0,0.2);}
+nav ul {list-style:none;display:flex;justify-content:center;padding:12px;flex-wrap:wrap;}
+nav li {margin:8px 16px;}
+nav a {color:#0f172a;font-weight:600;text-decoration:none;}
+nav a:hover {color:#2563eb;}
+.section {background:white;max-width:1200px;margin:55px auto;padding:45px;border-radius:22px;box-shadow:0 25px 45px rgba(0,0,0,0.15);width:92%;}
+.section h2 {font-size:32px;margin-bottom:20px;color:#2563eb;}
+.grid {display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:25px;}
+.card {background:#f1f5f9;padding:25px;border-radius:18px;}
+.card:hover {transform:translateY(-8px);box-shadow:0 18px 35px rgba(0,0,0,0.2);}
+button {background:#2563eb;color:white;border:none;padding:12px 22px;border-radius:10px;cursor:pointer;font-weight:bold;}
+button:hover {transform:scale(1.05);}
+input,textarea {width:100%;padding:10px;margin:6px 0 14px;border:1px solid #ccc;border-radius:8px;}
+.progress {background:#e5e7eb;border-radius:20px;overflow:hidden;margin-top:10px;}
+.progress div {height:16px;background:#2563eb;}
+.project-box {background:#dbeafe;padding:15px;border-radius:12px;margin-top:12px;}
+ul.custom {padding-left:20px;}
+footer {background:#0f172a;color:white;padding:25px;text-align:center;margin-top:60px;}
+@media(max-width:600px){header h1{font-size:30px;}.section{padding:25px;}}
+</style>
+</head>
+<body>
+<header>
+<h1>Rudra Raj</h1>
+<p>Generative AI Enthusiast | JavaScript | Web Developer</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#education">Education</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#hobbies">Hobbies</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+
+<section id="about" class="section">
+<h2>About Me</h2>
+<img src="rudraa.img.jpeg" width="150" height="150" style="border-radius:50%;border:6px solid #2563eb;display:block;margin:20px auto;">
+<p>Hello! I'm <b>Rudra Raj</b>, a passionate learner deeply interested in the field of <b>Generative Artificial Intelligence</b> and modern web technologies.</p>
+<p>I enjoy creating interactive and responsive websites using <b>HTML, CSS, and JavaScript</b>. My goal is to combine creativity with technology to build meaningful digital solutions.</p>
+<button onclick="showMoreAbout()">Read More</button>
+<div id="moreAbout" class="project-box" style="display:none;"></div>
+</section>
+
+<section id="education" class="section">
+<h2>Education</h2>
+<table border="1" width="100%" cellpadding="10" style="background:#2563eb;color:white;">
+<tr><th>Qualification</th><th>Board</th><th>Status</th></tr>
+<tr><td>10th</td><td>CBSE</td><td>Passed</td></tr>
+</table>
+</section>
+
+<section id="skills" class="section">
+<h2>Skills & Interests</h2>
+<div class="grid">
+<div class="card">
+<h3>Generative AI</h3>
+<p>Prompt Engineering, AI Tools, Automation</p>
+<div class="progress"><div style="width:78%"></div></div>
+</div>
+<div class="card">
+<h3>JavaScript</h3>
+<p>DOM, Events, Functions, innerHTML</p>
+<div class="progress"><div style="width:85%"></div></div>
+</div>
+<div class="card">
+<h3>Web Development</h3>
+<p>HTML5, CSS3, Responsive UI</p>
+<div class="progress"><div style="width:82%"></div></div>
+</div>
+</div>
+</section>
+
+<section id="projects" class="section">
+<h2>JavaScript Mini Projects</h2>
+<div class="grid">
+<div class="card">
+<h3>Calculator</h3>
+<input id="n1" placeholder="Number 1">
+<input id="n2" placeholder="Number 2">
+<button onclick="calculate()">Add</button>
+<div id="calcOut" class="project-box"></div>
+</div>
+<div class="card">
+<h3>Counter App</h3>
+<h1 id="counter">0</h1>
+<button onclick="increase()">+</button>
+<button onclick="decrease()">-</button>
+</div>
+<div class="card">
+<h3>Number Checker</h3>
+<input id="numCheck" placeholder="Enter number">
+<button onclick="checkNum()">Check</button>
+<div id="numResult"></div>
+</div>
+<div class="card">
+<h3>To-Do List</h3>
+<input id="todoInput" placeholder="New task">
+<button onclick="addTodo()">Add</button>
+<ul id="todoList" class="custom"></ul>
+</div>
+</div>
+</section>
+
+<section id="hobbies" class="section">
+<h2>Hobbies</h2>
+<ul class="custom">
+<li>🏏 Playing Cricket</li>
+<li>🎧 Listening to Music</li>
+<li>👫 Enjoying time with Friends</li>
+</ul>
+</section>
+
+<section id="contact" class="section">
+<h2>Contact Me</h2>
+<input id="username" placeholder="Your Name">
+<textarea placeholder="Your Message"></textarea>
+<button onclick="submitForm()">Submit</button>
+</section>
+
+<footer>
+<p>© 2025 Rudra Raj | All Units Combined Portfolio</p>
+</footer>
+
+<script>
+function showMoreAbout(){document.getElementById("moreAbout").style.display="block";document.getElementById("moreAbout").innerHTML="I continuously explore Generative AI, automation tools, and modern web development. I believe consistent learning and practice lead to success.";}
+function calculate(){document.getElementById("calcOut").innerHTML="Result: <b>"+(Number(document.getElementById("n1").value)+Number(document.getElementById("n2").value))+"</b>";}
+let count=0;function increase(){document.getElementById("counter").innerHTML=++count;}
+function decrease(){document.getElementById("counter").innerHTML=--count;}
+function checkNum(){let n=Number(document.getElementById("numCheck").value);document.getElementById("numResult").innerHTML=(n>0)?"Positive":(n<0)?"Negative":"Zero";}
+function addTodo(){let li=document.createElement("li");li.innerHTML=document.getElementById("todoInput").value;document.getElementById("todoList").appendChild(li);}
+function submitForm(){alert("Thank you "+document.getElementById("username").value+"! Message sent.");}
+</script>
+</body>
+</html>
